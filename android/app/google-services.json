@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "249999705797",
+    "project_id": "dapur-rasa-9c401",
+    "storage_bucket": "dapur-rasa-9c401.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249999705797:android:79b7eb96232ce90ffad2ac",
+        "android_client_info": {
+          "package_name": "com.dapurrasa.dapur_rasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdbhsYhsgnyd0YuIewe3yymxhLrI5x7gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249999705797:android:667e5449276fe67dfad2ac",
+        "android_client_info": {
+          "package_name": "com.example.dapur_rasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdbhsYhsgnyd0YuIewe3yymxhLrI5x7gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
